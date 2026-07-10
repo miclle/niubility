@@ -16,7 +16,7 @@ require (
 	github.com/jackc/pgx/v5 v5.9.2
 	github.com/spf13/viper v1.21.0
 	github.com/xen0n/go-workwx/v2 v2.0.0-alpha.1
-	golang.org/x/crypto v0.51.0
+	golang.org/x/crypto v0.52.0
 	golang.org/x/oauth2 v0.36.0
 	gorm.io/driver/mysql v1.6.0
 	gorm.io/driver/postgres v1.6.0
